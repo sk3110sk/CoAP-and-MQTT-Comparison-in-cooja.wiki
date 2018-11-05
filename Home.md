@@ -36,4 +36,5 @@ Doesnot work for Z1 motes.
 So we are  initializing random seed before starting of every simulation.
 
 ## Week-8:(Nov-04 to Nov -09)
+    ## Performing simulations on COOJA for dumbbell,line,grid,flower typologies.
 ## Week-9:(Nov-11 to Nov -16)
