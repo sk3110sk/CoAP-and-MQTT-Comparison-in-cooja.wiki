@@ -18,11 +18,21 @@ Welcome to the CoAP-and-MQTT-Comparison-in-cooja wiki!
 1.Differentiating  the  CoAP,CoCOA and CoCOA+ congestion control mechanisms.
 ## Week6:(Oct-21 to Oct-26)
   ## Task:                           
-       To generate different 6 digit random seed to random_init() function for each reload.                                    
+       To generate different 6 digit random seed to built in RNG function for each reload of the simulation automatically.                                    
  ##  Solution:
        Tried using built in time.h functions for hello world program,then took the same logic to er-rest example,
        worked at command line,but on COOJA simulator with  Z1 motes did not compile due to lack of support for time.h.
 ## Week7:(Oct-28 to Nov -02)
-1.Discussed with course Instructor and Got  clarified our doubts  about the parameters for experiments and number of simulations to be conducted etc.
+1.Discussed with course Instructor on assignment and Got our doubts clarified about the parameters for experiments and number of simulations to be conducted etc.
+2. ## Task:                           
+       To generate different  random seed to random_init() function of COOJA for each reload using COOJA's built-in functions.                                   
+  ## Solution:
+       1.Tried using built in time.h functions for  to er-rest example,worked at command line,but on COOJA simulator with  Z1 motes did not compile due to lack of support for time.h.
+       2.Each node should have a different random seed, since the seed is set (using node ID) during initialization     (platform/sky/contiki-sky-main.c). In either case, you could always call the "random_init(unsigned short seed)" function to manually set a seed.Didn't work.
+       3. When you create a new simulation in COOJA you can specify the random seed, by default '123456'. You can either change it manually, or make COOJA automatically generate a new random seed each time you load the simulation (via the checkbox) Note however that if you emulate Sky motes, Contiki's random seed is fixed (see contiki-sky-main.c:261). Although this is perhaps not ideal, COOJA should reflect the behavior of real nodes. If you want COOJA's random seed to propagate into Contiki, you can use the following trick: * Create a variable named 'rseed' in Contiki, either in contiki-sky-main.c, or in your own application * Re-initialize the random library using this variable: random_init(rseed); This variable (if existing) is set to a node- and seed-specific value when Contiki boots (see MspMoteID.java:179).
+I have found something:random_init(ds2411_id[0] + node_id);
+Doesnot work for Z1 motes.
+So we are  initializing random seed before stating of every simulation.
+
 ## Week-8:(Nov-04 to Nov -09)
 ## Week-9:(Nov-11 to Nov -16)
