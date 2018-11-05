@@ -24,7 +24,8 @@ Welcome to the CoAP-and-MQTT-Comparison-in-cooja wiki!
        worked at command line,but on COOJA simulator with  Z1 motes did not compile due to lack of support for time.h.
 ## Week7:(Oct-28 to Nov -02)
 1.Discussed with course Instructor on assignment and Got our doubts clarified about the parameters for experiments and number of simulations to be conducted etc.                                                                         
-2.###  ## Task:                           
+2.###  
+   ## Task:                           
        To generate different  random seed to random_init() function of COOJA for each reload using COOJA's built-in functions.                                   
   ## Solution:
        1.Tried using built in time.h functions for  to er-rest example,worked at command line,but on COOJA simulator with  Z1 motes did not compile due to lack of support for time.h.
