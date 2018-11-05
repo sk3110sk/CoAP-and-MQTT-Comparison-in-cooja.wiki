@@ -17,8 +17,11 @@ Welcome to the CoAP-and-MQTT-Comparison-in-cooja wiki!
 ## Week5:(Oct-14 to Oct-19)
 1.Differentiating  the  CoAP,CoCOA and CoCOA+ congestion control mechanisms.
 ## Week6:(Oct-21 to Oct-26)
-  1.Task Given:To generate different 6 digit random seed to random_init() function for each reload.                                    
-  Solution:Tried using built in time.h functions for hello world program,then took the same logic to er-rest           example,worked at command line,but on COOJA simulator with  Z1 motes did not compile due to lack of support for time.h.
+  ## Task:                           
+       To generate different 6 digit random seed to random_init() function for each reload.                                    
+ ##  Solution:
+       Tried using built in time.h functions for hello world program,then took the same logic to er-rest example,
+       worked at command line,but on COOJA simulator with  Z1 motes did not compile due to lack of support for time.h.
 ## Week7:(Oct-28 to Nov -02)
 1.Discussed with course Instructor and Got  clarified our doubts  about the parameters for experiments and number of simulations to be conducted etc.
 ## Week-8:(Nov-04 to Nov -09)
